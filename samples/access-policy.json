@@ -1,0 +1,20 @@
+{
+  "allowed_algs": [
+    "HS256",
+    "RS256"
+  ],
+  "profile": "at+jwt",
+  "issuer": "https://issuer.example",
+  "audience": "https://api.example",
+  "keys": [
+    {
+      "kid": "k1",
+      "alg": "HS256",
+      "k": "bWFkZS11cC1oczI1Ni1rZXktZm9yLXRlc3RzLW9ubHktMDEyMzQ1Njc4OQ"
+    },
+    {
+      "kid": "r1",
+      "alg": "RS256"
+    }
+  ]
+}

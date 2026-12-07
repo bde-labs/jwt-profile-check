@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "jwt-profile-check"
+version = "0.1.0"
+description = "Offline JWT checker for RFC 7519 claims, RFC 8725 algorithm rules, and the RFC 9068 at+jwt access-token profile."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+dependencies = []
+keywords = ["jwt", "jws", "rfc7519", "rfc8725", "rfc9068", "oauth", "access-token", "validator"]
+
+[project.scripts]
+jwt-profile-check = "jwt_profile_check.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/jwt-profile-check"
+Repository = "https://github.com/bde-labs/jwt-profile-check"
+Issues = "https://github.com/bde-labs/jwt-profile-check/issues"
+
+[tool.setuptools]
+packages = ["jwt_profile_check"]
